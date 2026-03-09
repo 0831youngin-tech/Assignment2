@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Balloon Time Selector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="card">
+    <h1>Balloon Time Selector</h1>
+
+    <div class="top">
+      <div class="buttons">
+        <button id="start">Start</button>
+        <button id="pop">POP</button>
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <div class="micro" id="micro">Pop your time.</div>
+
+    <div class="stage">
+      <div class="sky" id="sky">
+        <div class="string" id="string"></div>
+        <div class="balloon" id="balloon"></div>
+      </div>
+
+      <div class="ruler" id="ruler" aria-label="ruler">
+        <div class="rulerLabel topLabel">11:59 PM</div>
+        <div class="ticks" id="ticks"></div>
+        <div class="rulerLabel bottomLabel">12:00 AM</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

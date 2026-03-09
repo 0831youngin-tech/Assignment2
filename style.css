@@ -1,0 +1,159 @@
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f5f5f5;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.card{
+  width:680px;
+  background:#fff;
+  padding:20px;
+  border:1px solid #ccc;
+}
+
+h1{
+  margin:0 0 10px;
+  font-size:18px;
+}
+
+.top{
+  margin-bottom:10px;
+}
+
+.buttons{
+  display:flex;
+  gap:8px;
+}
+
+button{
+  padding:6px 10px;
+  cursor:pointer;
+  border:1px solid #bbb;
+  background:#fff;
+}
+
+.micro{
+  font-size:22px;
+  font-weight:bold;
+  margin:10px 0 14px;
+}
+
+/* removed dotted/dashed box */
+.stage{
+  height:360px;
+  border:0;                 /* <-- important */
+  display:flex;
+  gap:12px;
+  padding:12px;
+  box-sizing:border-box;
+}
+
+/* main area */
+.sky{
+  position:relative;
+  flex:1;
+  border:1px solid #e3e3e3;
+  background:#fff;
+  overflow:hidden;
+}
+
+/* balloon */
+.balloon{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  width:80px;
+  height:100px;
+  background:pink;
+  border-radius:50%;
+  border:1px solid #e5a2b6;
+}
+
+.balloon:after{
+  content:"";
+  position:absolute;
+  bottom:-12px;
+  left:50%;
+  transform:translateX(-50%);
+  border-left:8px solid transparent;
+  border-right:8px solid transparent;
+  border-bottom:12px solid pink;
+}
+
+.string{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  width:2px;
+  background:#111;
+}
+
+/* ruler (simple + clean) */
+.ruler{
+  width:70px;
+  border:1px solid #e3e3e3;
+  background:#fff;
+  position:relative;
+  padding:10px 8px;
+  box-sizing:border-box;
+}
+
+.rulerLabel{
+  font-size:11px;
+  color:#333;
+  text-align:right;
+}
+
+.topLabel{
+  position:absolute;
+  top:6px;
+  right:8px;
+}
+
+.bottomLabel{
+  position:absolute;
+  bottom:6px;
+  right:8px;
+}
+
+/* tick area */
+.ticks{
+  position:absolute;
+  left:8px;
+  right:8px;
+  top:24px;
+  bottom:24px;
+}
+
+/* one center line */
+.ticks:before{
+  content:"";
+  position:absolute;
+  left:16px;
+  top:0;
+  bottom:0;
+  width:2px;
+  background:#777;
+}
+
+/* tick lines (made by divs from JS) */
+.tick{
+  position:absolute;
+  left:16px;          /* start at center line */
+  height:1px;
+  background:#777;
+}
+
+.tick.minor{
+  width:10px;         /* short tick */
+  opacity:0.55;
+}
+
+.tick.major{
+  width:18px;         /* longer tick */
+  opacity:0.9;
+}
